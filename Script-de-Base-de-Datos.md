@@ -1,4 +1,4 @@
-CREATE DATABASE UniversidadSalle;
+`CREATE DATABASE UniversidadSalle;
 
 USE UniversidadSalle;
 
@@ -38,3 +38,4 @@ ALTER TABLE Persona ADD COLUMN IdPersona INT;
 
 ALTER TABLE Persona ADD CONSTRAINT FK_Persona_TipoPersona FOREIGN KEY (IdPersona) REFERENCES TipoPersona(Id);
 
+`
